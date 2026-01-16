@@ -8,5 +8,6 @@ class Program
         string? name=Console.Readline();
         Console.WriteLine($"hello {name}");
         Console.WriteLine("How are you?");
+        Console.WriteLine(1+1);
     }
 }
